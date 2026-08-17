@@ -1,1 +1,2 @@
-Welcome to the GoblinModMakerTwo wiki!
+# Welcome to the Goblin Mod Maker wiki!
+Here will be all of the documentation surrounding the app. If you notice outdated or missing info, feel free to [let us know](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/issues/new) or update it yourself.
