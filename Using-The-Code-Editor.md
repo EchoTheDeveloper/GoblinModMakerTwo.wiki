@@ -23,16 +23,4 @@
 
 # Tools
 * **Path:** `Edit > [Tool Name]`
-
-| Action | Shortcut | Function |
-|---|---|---|
-| **Undo** | `Ctrl+Z` | Typical Undo |
-| **Redo** | `Ctrl+Y` | Typical Redo |
-| **Copy** | `Ctrl+C` | Typical Copy |
-| **Cut** | `Ctrl+X` | Typical Cut |
-| **Paste** | `Ctrl+V` | Typical Paste |
-| **Select All** | `Ctrl+A` | Typical Select All |
-| **Find** | `Ctrl+F` | Finds occurrences of provided text in open tab |
-| **Replace** | `Ctrl+H` | Allows you to replace occurrences of given text with different text |
-| **Go To Line** | `Ctrl+G` | Goes to line : column |
-| **Go To Definition** | `F12`, `Ctrl+Left Mouse Button` | Goes to definition. If the definition is not in your project, the file will be decompiled and added as another tab. <br> Find more information about decompiling [here]() |
+* See [Code Editor Tools]()
