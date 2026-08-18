@@ -10,7 +10,7 @@ Not yet added https://trello.com/c/6xVKzg68/54-create-an-update-service-to-check
 # Creating your first mod
 1. *See [Creating a New Mod](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Mod-Development#creating-a-new-mod) to get started*
 2. When the code editor opens, you'll be greeted by your mod, which will only contain one file. This is the main file of your project and is where your mod connects to GoblinManager. 
-3. *See [Using The Code Editor]() to learn about how to use the code editor*.
+3. *See [Using The Code Editor](Using-The-Code-Editor) to learn about how to use the code editor*.
 4. *Also see [Using GoblinManager]() to learn about Goblin Manager in your mod*
 5. The main file with have the following logic.
 ### Main File Template Snippet Explaination
