@@ -6,8 +6,8 @@
 | **New Project** | `Ctrl+Shift+N` | [New Project Popup](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Mod-Development#new-mod-popup) |
 | **Open From Existing** | `Ctrl+O` | [Open Existing Project Popup](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Mod-Development#open-from-existing) |
 | **Open From File** | `Ctrl+Shift+O` | [Open Project From File Popup](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Mod-Development#open-from-file)|
-| **New File** | `Ctrl+N` | [New File Popup]() |
-| **New Folder** | `Ctrl+M` | [New Folder Popup]() |
+| **New File** | `Ctrl+N` | [New File Popup](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Project-Window#new-file-popup) |
+| **New Folder** | `Ctrl+M` | [New Folder Popup](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Project-Window#new-folder-popup) |
 | **Save File** | `Ctrl+S` | Saves active file |
 | **Open Decompiler** | None | [Decompiler Info](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Project-Window#the-decompiler) |
 | **Exit** | `Ctrl+Q` | Quits project|
@@ -55,8 +55,8 @@
 ## Context Menu
 | Action | Function |
 |  ---   |   ---    |
-| New File | [New File Popup]() |
-| New Folder | [New Folder Popup]() |
+| New File | [New File Popup](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Project-Window#new-file-popup) |
+| New Folder | [New Folder Popup](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Project-Window#new-folder-popup) |
 | Rename | Renames selected item |
 | Open In Explorer | Opens selected item in explorer |
 | Delete | Deletes selected item |
