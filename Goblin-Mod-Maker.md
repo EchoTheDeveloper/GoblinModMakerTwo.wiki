@@ -23,6 +23,44 @@
 ---
 
 # Themes
+* Themes can be changed in settings under `Select Theme`
+* They are loaded from `[GMM Folder]/Resources/Themes`
+
+## Colors
+
+<details> <summary>App Colors</summary>
+
+| Key | Location |
+|---|---|
+| `editor.background` | Main code editor<br>Folding margin<br>Selected folding marker |
+| `editor.foreground` | Code editor text<br>Selected folding marker |
+| `editorLineNumber.foreground` | Code editor line numbers |
+| `editor.lineHighlightBackground` | Background and border of the current line |
+| `editor.selectionBackground` | Selected text<br>Folding markers |
+| `env.foreground` | General application text<br>Focused and hovered text fields<br>Menu shortcuts and arrows<br>Title bar buttons<br>Checkbox text and checkmarks |
+| `link` | Links |
+| `link.hover` | Links when hovered |
+| `tab.bg.inactive` | Inactive tabs |
+| `tab.bg.inactive.hover` | Menu backgrounds and borders<br>ComboBox dropdowns<br>Inactive tabs when hovered |
+| `tab.bg.inactive.unfocused.hover` | Inactive tabs when the window is unfocused and hovered<br>Hovered ComboBoxes<br>Hovered text fields<br>Hovered buttons and menu items |
+| `tab.bg.unfocused` | Inactive tabs when the window is unfocused<br>Pressed ComboBoxes and buttons |
+| `tab.close.unfocused` | Tab close button when the window is unfocused |
+| `tab.close.hover` | Tab close button when hovered |
+| `tab.separator` | Tab separators<br>Inactive tab close button when hovered |
+| `decoration.bg.hover` | Minimize and maximize buttons when hovered<br>Hovered checked checkboxes |
+| `decoration.bg.pressed` | Minimize and maximize buttons when pressed<br>Pressed checkboxes |
+| `decoration.exit.bg.hover` | Close button when hovered |
+| `decoration.exit.bg.pressed` | Close button when pressed |
+
+</details>
+
+<details> <summary>Code Syntax Colors</summary>
+
+| Key | Location |
+|---|---|
+| `TO BE ADDED` |  |
+
+</details>
 
 ---
 
