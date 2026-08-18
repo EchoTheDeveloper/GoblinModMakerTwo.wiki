@@ -3,13 +3,13 @@
 | Action | Shortcut | Function | 
 |  ---   |   ---    |    ---   |
 | **Save Project** | `Ctrl+Shift+S` | Saves project|
-| **New Project** | `Ctrl+Shift+N` | [New Project popup](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Mod-Development#new-mod-popup) |
-| **Open From Existing** | `Ctrl+O` | [Open Existing Project popup](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Mod-Development#open-from-existing) |
-| **Open From File** | `Ctrl+Shift+O` | [Open Project From File popup](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Mod-Development#open-from-file)|
-| **New File** | `Ctrl+N` | [New File popup]() |
-| **New Folder** | `Ctrl+M` | [New Folder popup]() |
+| **New Project** | `Ctrl+Shift+N` | [New Project Popup](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Mod-Development#new-mod-popup) |
+| **Open From Existing** | `Ctrl+O` | [Open Existing Project Popup](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Mod-Development#open-from-existing) |
+| **Open From File** | `Ctrl+Shift+O` | [Open Project From File Popup](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Mod-Development#open-from-file)|
+| **New File** | `Ctrl+N` | [New File Popup]() |
+| **New Folder** | `Ctrl+M` | [New Folder Popup]() |
 | **Save File** | `Ctrl+S` | Saves active file |
-| **Open Decompiler** | None | [Decompiler Info]() |
+| **Open Decompiler** | None | [Decompiler Info](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Project-Window#the-decompiler) |
 | **Exit** | `Ctrl+Q` | Quits project|
 ## Edit 
 | Action | Shortcut | Function |
@@ -23,18 +23,18 @@
 | **Find** | `Ctrl+F` | Finds occurrences of provided text in open tab |
 | **Replace** | `Ctrl+H` | Allows you to replace occurrences of given text with different text |
 | **Go To Line** | `Ctrl+G` | Goes to line : column |
-| **Go To Definition** | `F12`, `Ctrl+Left Mouse Button` | Goes to definition. If the definition is not in your project, the file will be decompiled and added as another tab. <br> Find more information about decompiling [here]() |
+| **Go To Definition** | `F12`, `Ctrl+Left Mouse Button` | Goes to definition. If the definition is not in your project, the file will be decompiled and added as another tab. <br> Find more information about decompiling [here](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Project-Window#decompiling) |
 ## Mod
 | Action | Shortcut | Function |
 |---|---|---|
-| **Configure Mod** | `Ctrl+Alt` | [Configure Mod popup](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Mod-Development#configure-mod-popup) |
-| **Create Harmony Patch** | `Ctrl+Alt+H` | [Create Harmony Patch popup](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Mod-Development#harmony-patches) |
-| **Create Config Item** | `Ctrl+Alt+C` | [Create Config Item popup](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Mod-Development#config-items) |
-| **Create Keybind** | `Ctrl+Alt+K` | [Create Keybind popup](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Mod-Development#keybinds) |
+| **Configure Mod** | `Ctrl+Alt` | [Configure Mod Popup](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Mod-Development#configure-mod-popup) |
+| **Create Harmony Patch** | `Ctrl+Alt+H` | [Create Harmony Patch Popup](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Mod-Development#harmony-patches) |
+| **Create Config Item** | `Ctrl+Alt+C` | [Create Config Item Popup](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Mod-Development#config-items) |
+| **Create Keybind** | `Ctrl+Alt+K` | [Create Keybind Popup](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Mod-Development#keybinds) |
 ## Build
 | Action | Shortcut | Function |
 |---|---|---|
-| **Build And Install** | `Ctrl+B` | [Build and install mod]() |
+| **Build And Install** | `Ctrl+B` | [Build and install mod](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Mod-Development#build-and-install) |
 | **Quick Build** | `Ctrl+Shift+B` | [Quick Build](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Mod-Development#quick-build) |
 | **Create Mod Files** | None | [Create Mod Files](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Mod-Development#create-mod-files) |
 | **Revert Csproj file** | None | [Revert Csproj file](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Mod-Development#revert-csproj-file) |
@@ -55,11 +55,19 @@
 ## Context Menu
 | Action | Function |
 |  ---   |   ---    |
-| New File | [New File popup]() |
-| New Folder | [New Folder popup]() |
+| New File | [New File Popup]() |
+| New Folder | [New Folder Popup]() |
 | Rename | Renames selected item |
 | Open In Explorer | Opens selected item in explorer |
 | Delete | Deletes selected item |
+
+## Files
+### New File Popup
+* **File Name:** This is the name of the file. If you don't add an extention then the .cs extention will be added. 
+* **Note:** The file will be added in the directory where you right clicked, if you didn't right click to add new file, then it will be added in `Files`
+### New Folder Popup
+* **Folder Name:** This is the name of the folder. 
+* **Note:** The folderwill be added in the directory where you right clicked, if you didn't right click to add new folder, then it will be added in `Files`
 
 ## Appearance
 * Can be hidden via settings
