@@ -113,7 +113,7 @@ In the editor, locate `Mod > Configure Mod`. Details can be changed at any time.
 ### Quick Build
 * **Path:** `Build > Quick Build`
 * **Shortcut:** `Ctrl + Shift + B`
-* **Function:** Basically [build](#build-and-install) but will skip all popups except the ones you are fine with which you can change in [Settings](ADD_QUICK_BUILD_SETTINGS_LINK).
+* **Function:** Basically [build](#build-and-install) but will skip all popups except the ones you are fine with which you can change in [Settings](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Settings#quick-build-preferences).
 ### Create Mod Files
 * **Path:** `Build > Create Mod Files`
 * **Function:** This will create all the mod files that are created during build. You do not have to press this before building. It wil be called on build; this is simply for previewing.
