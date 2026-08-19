@@ -82,7 +82,7 @@
 | Scope | Example | Description |
 |---|---|---|
 | `comment.block` | `/* comment */` | Block comments |
-| `comment.block.documentation` | `/// documentation` | XML documentation comments |
+| `comment.block.documentation` | `///` | XML documentation comments |
 | `comment.line` | `// comment` | Single-line comments |
 | `comment.line.double-slash` | `// comment` | The `//` portion of a line comment, depending on punctuation context |
 
