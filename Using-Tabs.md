@@ -4,7 +4,7 @@
 * There can only be one of every file open at a time. But I acknowledge that would be inconvenient in a split tab setting, so when split tab is added, I'll be sure to work on a linked tab system where there is a central tab containing the information about the file, then a linked tab will still appear as a tab, but everything is routed to that other tab. This will hopefully prevent syncing problems. No clue if it will actually work tho.
 
 ### Decompiled Tabs
-* ***See [Decompiled Tabs](#decompiled-tabs-1)***
+* ***See [Decompiled Tabs](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Decompiling#decompiled-tabs)***
 
 ## Shortcuts
 | Shortcut | Function |
