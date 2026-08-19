@@ -23,4 +23,4 @@
 
 # Tools
 * **Path:** `Edit > [Tool Name]`
-* See [Code Editor Tools]()
+* See [Code Editor Tools](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Menu-Bar#edit)
