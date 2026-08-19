@@ -6,7 +6,7 @@
 ### Select Theme
 * These are the loaded themes that you can choose from. The set the color scheme for the entire app. 
 * Themes are loaded from `[GMM Folder]/Resources/Themes`
-* Learn more about themes [here]()
+* Learn more about themes [here](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Themes)
 
 ### Code Editor Preferences
 * **Show Line Numbers:** This decides whether line numbers are shown in the code editor
