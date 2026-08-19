@@ -2,8 +2,8 @@
 ## Context Menu
 | Action | Function |
 |  ---   |   ---    |
-| New File | [New File Popup](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Project-Window#new-file-popup) |
-| New Folder | [New Folder Popup](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Project-Window#new-folder-popup) |
+| New File | [New File Popup](#new-file-popup) |
+| New Folder | [New Folder Popup](#new-folder-popup) |
 | Rename | Renames selected item |
 | Open In Explorer | Opens selected item in explorer |
 | Delete | Deletes selected item |
