@@ -9,7 +9,7 @@
 | **New File** | `Ctrl+N` | [New File Popup](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Using-The-File-Tree#new-file-popup) |
 | **New Folder** | `Ctrl+M` | [New Folder Popup](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Using-The-File-Tree#new-folder-popup) |
 | **Save File** | `Ctrl+S` | Saves active file |
-| **Open Decompiler** | None | [Decompiler Info](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Project-Window#the-decompiler) |
+| **Open Decompiler** | None | [Decompiler Info](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Decompiling#the-decompiler) |
 | **Exit** | `Ctrl+Q` | Quits project|
 ## Edit 
 | Action | Shortcut | Function |
@@ -23,7 +23,7 @@
 | **Find** | `Ctrl+F` | Finds occurrences of provided text in open tab |
 | **Replace** | `Ctrl+H` | Allows you to replace occurrences of given text with different text |
 | **Go To Line** | `Ctrl+G` | Goes to line : column |
-| **Go To Definition** | `F12`, `Ctrl+Left Mouse Button` | Goes to definition. If the definition is not in your project, the file will be decompiled and added as another tab. <br> Find more information about decompiling [here](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Project-Window#decompiling) |
+| **Go To Definition** | `F12`, `Ctrl+Left Mouse Button` | Goes to definition. If the definition is not in your project, the file will be decompiled and added as another tab. <br> Find more information about decompiling [here](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Decompiling) |
 ## Mod
 | Action | Shortcut | Function |
 |---|---|---|
@@ -41,7 +41,7 @@
 ## Settings
 | Action | Shortcut | Function |
 |---|---|---|
-| **Settings** | `Ctrl+,` | [Settings Window]() |
+| **Settings** | `Ctrl+,` | [Settings Window](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Settings) |
 | **Reload Visuals** | None | Reloads the theme |
 ## Help
 | Action | Shortcut | Function |
