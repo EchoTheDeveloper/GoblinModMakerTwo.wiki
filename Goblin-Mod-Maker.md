@@ -94,7 +94,7 @@
 
 | Scope | Example | Description |
 |---|---|---|
-| `constant.language.boolean` | `true`, `false` | Boolean constants |
+| `constant.language.boolean` |  | Boolean constants |
 | `constant.language.boolean.true` | `true` | `true` boolean value |
 | `constant.language.boolean.false` | `false` | `false` boolean value |
 | `constant.language.null` | `null` | Null literal |
@@ -127,7 +127,7 @@
 | Scope | Example | Description |
 |---|---|---|
 | `entity.name.function` | `void "MethodName"()` | Function or method name |
-| `entity.name.tag` | child | XML documentation tag |
+| `entity.name.tag` | | XML documentation tag |
 | `entity.name.tag.localname` | `<"summary">`, `<"param">` | Local name of an XML tag |
 | `entity.name.type.alias` | `using "Console" = System.Console` | Type alias |
 | `entity.name.type.class` | `class "ClassName"` | Class name |
@@ -148,12 +148,6 @@
 | `entity.name.variable.parameter` | `void Method(int "num")` | Method parameter |
 | `entity.name.variable.property` | `int "Num" { get; set; }` | Property declaration |
 | `entity.name.variable.tuple-element` | `("str", "num")` | Tuple element |
-
-#### Other
-
-| Scope | Example | Description |
-|---|---|---|
-| `entity.other.attribute-name.localname` | `[Obsolete]` | Local name of an attribute ??? |
 
 ---
 
@@ -251,7 +245,7 @@
 
 | Scope | Example | Description |
 |---|---|---|
-| `keyword.type` | children | Built-in type keyword |
+| `keyword.type` | | Built-in type keyword |
 | `keyword.type.bool` | `bool` | Boolean type |
 | `keyword.type.interface` | `interface` | Interface type |
 | `keyword.type.object` | `object` | Object type |
@@ -358,7 +352,7 @@
 
 | Scope | Example | Description |
 |---|---|---|
-| `storage.type.accessor` | children | Property accessor |
+| `storage.type.accessor` | | Property accessor |
 | `storage.type.accessor.get` | `get` | Getter |
 | `storage.type.accessor.set` | `set` | Setter |
 | `storage.type.accessor.init` | `init` | Init accessor |
