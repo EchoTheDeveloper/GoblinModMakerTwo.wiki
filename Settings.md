@@ -19,10 +19,3 @@
 ### BepInEx
 * **Install BepInEx:** Will install the latest version of BepInEx
 * Gets the latest update from https://github.com/BepInEx/BepInEx/releases
-
-
-# Tutorials
-
----
-
-# Errors
