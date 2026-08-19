@@ -6,8 +6,8 @@
 | **New Project** | `Ctrl+Shift+N` | [New Project Popup](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Mod-Development#new-mod-popup) |
 | **Open From Existing** | `Ctrl+O` | [Open Existing Project Popup](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Mod-Development#open-from-existing) |
 | **Open From File** | `Ctrl+Shift+O` | [Open Project From File Popup](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Mod-Development#open-from-file)|
-| **New File** | `Ctrl+N` | [New File Popup](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Project-Window#new-file-popup) |
-| **New Folder** | `Ctrl+M` | [New Folder Popup](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Project-Window#new-folder-popup) |
+| **New File** | `Ctrl+N` | [New File Popup](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Using-The-File-Tree#new-file-popup) |
+| **New Folder** | `Ctrl+M` | [New Folder Popup](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Using-The-File-Tree#new-folder-popup) |
 | **Save File** | `Ctrl+S` | Saves active file |
 | **Open Decompiler** | None | [Decompiler Info](https://github.com/EchoTheDeveloper/GoblinModMakerTwo/wiki/Project-Window#the-decompiler) |
 | **Exit** | `Ctrl+Q` | Quits project|
