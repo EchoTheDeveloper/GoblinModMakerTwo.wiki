@@ -44,7 +44,9 @@
 | `constant` | Boolean, null, numeric, and character constants |
 | `entity` | Named code entities such as classes, methods, variables, and attributes |
 | `keyword` | C# keywords and operators |
-| `meta` | Additional semantic information such as accessors and interpolation |
+| `meta` | Additional semantic information such as ac
+[Themes.zip](https://github.com/user-attachments/files/31353002/Themes.zip)
+cessors and interpolation |
 | `punctuation` | Syntax punctuation such as braces, brackets, commas, and semicolons |
 | `storage` | Type declarations and modifiers |
 | `string` | String and character literals |
@@ -372,3 +374,6 @@
 | `variable.other.readwrite` | `"num" -= 1` | Variable references after declaration |
 
 </details>
+
+[Default Themes](https://github.com/user-attachments/files/31353006/Themes.zip)
+
